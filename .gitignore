@@ -1,0 +1,22 @@
+# Python / MATLAB 缓存
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.asv
+slprj/
+
+# 本机文件、密钥和临时输出
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.log
+.venv/
+venv/
+data/
+output/
+tem/
+tmp/
